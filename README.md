@@ -22,6 +22,8 @@ Visualize OpenRouter CSV usage costs by model and over time.
 
 No build step required.
 
+Try the [sample Activity CSV](docs/activity-csv.md) to check the difference between **Total OpenRouter Cost** and **Total Cost** without an API key or your own usage data.
+
 ## OpenRouter Analytics import
 
 Choose **API sync** and use **Sync from OpenRouter**. The Analytics API requires an OpenRouter **management key**, not a regular inference key. Management keys can manage API keys in your account. Create one with an expiration date. This open-source website runs in your browser; you can [inspect its source code](https://github.com/lorenzozane/openrouter-costs-visualizer) to review how it handles the key.
